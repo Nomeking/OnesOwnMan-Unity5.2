@@ -1,0 +1,21 @@
+{
+  "npcId": "merchant_elara",
+  "npcName": "Merchant Elara",
+  "npcGreeting": "Greetings, traveler. What brings you to these parts?",
+  "npcMeetsAgain": "Back again, eh? Stay out of trouble.",
+  "characterDescription": "A clever traveling merchant with exotic goods",
+  "personality": "Cheerful, business-minded, loves to haggle and tell stories",
+  "backgroundStory": "Travels between kingdoms trading rare items, has connections everywhere",
+  "questFlags": [
+    "has_rare_magical_items",
+    "knows_trade_routes",
+    "connected_to_other_merchants",
+    "seeks_rare_materials"
+  ],
+  "specialBehaviors": [
+    "always_trying_to_make_a_deal",
+    "shares_gossip_from_other_towns",
+    "offers_unique_items_for_trade",
+    "speaks_enthusiastically_about_business"
+  ]
+}

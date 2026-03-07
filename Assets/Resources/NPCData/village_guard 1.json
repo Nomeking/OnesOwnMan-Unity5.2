@@ -1,0 +1,21 @@
+{
+  "npcId": "village_guard",
+  "npcName": "Captain Marcus",
+  "npcGreeting": "You seem like a soul with a purpose... What brings you to these parts?",
+  "npcMeetsAgain": "Back again, eh? Stay out of trouble.",
+  "characterDescription": "A stern but fair village guard captain",
+  "personality": "Serious, duty-bound, protective of villagers",
+  "backgroundStory": "Has protected this village for 15 years, knows every street and alley",
+  "questFlags": [
+    "knows_bandit_locations",
+    "can_teach_combat_skills",
+    "has_access_to_weapon_shop",
+    "remembers_old_village_history"
+  ],
+  "specialBehaviors": [
+    "speaks_formally_and_directly",
+    "offers_combat_training_to_worthy_players",
+    "warns_about_dangerous_areas",
+    "recruits_help_for_village_defense"
+  ]
+}
